@@ -1,7 +1,1058 @@
 {
-  "generatedAt": "2026-10-23T14:32:21.144Z",
+  "generatedAt": "2026-10-30T16:22:31.179Z",
   "source": "Korea Customs Service (static snapshot)",
   "weeks": [
+    {
+      "startDate": "2026-11-01",
+      "export": [
+        {
+          "id": "20261101-AED-1",
+          "countryCode": "AE",
+          "currencyName": "UAE Dirham",
+          "currencyCode": "AED",
+          "rate": 361.73,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-ARS-1",
+          "countryCode": "AR",
+          "currencyName": "Argentine Peso",
+          "currencyCode": "ARS",
+          "rate": 0.87,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-AUD-1",
+          "countryCode": "AU",
+          "currencyName": "Australian Dollar",
+          "currencyCode": "AUD",
+          "rate": 933.66,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-BDT-1",
+          "countryCode": "BD",
+          "currencyName": "Taka",
+          "currencyCode": "BDT",
+          "rate": 10.72,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-BHD-1",
+          "countryCode": "BH",
+          "currencyName": "Bahraini Dinar",
+          "currencyCode": "BHD",
+          "rate": 3521.23,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-BND-1",
+          "countryCode": "BN",
+          "currencyName": "Brunei Dollar",
+          "currencyCode": "BND",
+          "rate": 1037.71,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-BRL-1",
+          "countryCode": "BR",
+          "currencyName": "Brazilian Real",
+          "currencyCode": "BRL",
+          "rate": 251.62,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-CAD-1",
+          "countryCode": "CA",
+          "currencyName": "Canadian Dollar",
+          "currencyCode": "CAD",
+          "rate": 948.15,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-CHF-1",
+          "countryCode": "CH",
+          "currencyName": "Swiss Franc",
+          "currencyCode": "CHF",
+          "rate": 1607.31,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-CLP-1",
+          "countryCode": "CL",
+          "currencyName": "Chilean Peso",
+          "currencyCode": "CLP",
+          "rate": 1.34,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-CNY-1",
+          "countryCode": "CN",
+          "currencyName": "Yuan Renminbi",
+          "currencyCode": "CNY",
+          "rate": 199.2,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-COP-1",
+          "countryCode": "CO",
+          "currencyName": "Colombian Peso",
+          "currencyCode": "COP",
+          "rate": 0.42,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-CZK-1",
+          "countryCode": "CZ",
+          "currencyName": "Czech Koruna",
+          "currencyCode": "CZK",
+          "rate": 60.98,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-DKK-1",
+          "countryCode": "DK",
+          "currencyName": "Danish Krone",
+          "currencyCode": "DKK",
+          "rate": 198.55,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-EGP-1",
+          "countryCode": "EG",
+          "currencyName": "Egyptian Pound",
+          "currencyCode": "EGP",
+          "rate": 23.71,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-ETB-1",
+          "countryCode": "ET",
+          "currencyName": "Ethiopian Birr",
+          "currencyCode": "ETB",
+          "rate": 8.22,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-EUR-1",
+          "countryCode": "EU",
+          "currencyName": "Euro",
+          "currencyCode": "EUR",
+          "rate": 1484,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-FJD-1",
+          "countryCode": "FJ",
+          "currencyName": "Fiji Dollar",
+          "currencyCode": "FJD",
+          "rate": 592.49,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-GBP-1",
+          "countryCode": "GB",
+          "currencyName": "Pound Sterling",
+          "currencyCode": "GBP",
+          "rate": 1772.94,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-HKD-1",
+          "countryCode": "HK",
+          "currencyName": "Hong Kong Dollar",
+          "currencyCode": "HKD",
+          "rate": 169.36,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-HUF-1",
+          "countryCode": "HU",
+          "currencyName": "Forint",
+          "currencyCode": "HUF",
+          "rate": 4.05,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-IDR-1",
+          "countryCode": "ID",
+          "currencyName": "Rupiah",
+          "currencyCode": "IDR",
+          "rate": 0.0733,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-ILS-1",
+          "countryCode": "IL",
+          "currencyName": "Shekel",
+          "currencyCode": "ILS",
+          "rate": 429.13,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-INR-1",
+          "countryCode": "IN",
+          "currencyName": "Indian Rupee",
+          "currencyCode": "INR",
+          "rate": 13.96,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-JOD-1",
+          "countryCode": "JO",
+          "currencyName": "Jordanian Dinar",
+          "currencyCode": "JOD",
+          "rate": 1873.85,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-JPY-1",
+          "countryCode": "JP",
+          "currencyName": "Yen",
+          "currencyCode": "JPY",
+          "rate": 8.4305,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-KES-1",
+          "countryCode": "KE",
+          "currencyName": "Kenyan Shilling",
+          "currencyCode": "KES",
+          "rate": 10.22,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-KHR-1",
+          "countryCode": "KH",
+          "currencyName": "Riel",
+          "currencyCode": "KHR",
+          "rate": 0.32,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-KRW-1",
+          "countryCode": "KR",
+          "currencyName": "Won",
+          "currencyCode": "KRW",
+          "rate": 1,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-KWD-1",
+          "countryCode": "KW",
+          "currencyName": "Kuwaiti Dinar",
+          "currencyCode": "KWD",
+          "rate": 4311.4,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-KZT-1",
+          "countryCode": "KZ",
+          "currencyName": "Kazakhstan tenge",
+          "currencyCode": "KZT",
+          "rate": 2.93,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-LKR-1",
+          "countryCode": "LK",
+          "currencyName": "Sri Lanka Rupee",
+          "currencyCode": "LKR",
+          "rate": 4,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-LYD-1",
+          "countryCode": "LY",
+          "currencyName": "Libyan Dinar",
+          "currencyCode": "LYD",
+          "rate": 206.95,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-MMK-1",
+          "countryCode": "MM",
+          "currencyName": "Kyat",
+          "currencyCode": "MMK",
+          "rate": 0.63,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-MNT-1",
+          "countryCode": "MN",
+          "currencyName": "Tugrik",
+          "currencyCode": "MNT",
+          "rate": 0.37,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-MOP-1",
+          "countryCode": "MO",
+          "currencyName": "Pataca",
+          "currencyCode": "MOP",
+          "rate": 164.32,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-MXN-1",
+          "countryCode": "MX",
+          "currencyName": "Mexican Peso",
+          "currencyCode": "MXN",
+          "rate": 71.06,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-MYR-1",
+          "countryCode": "MY",
+          "currencyName": "Malaysian Ringgit",
+          "currencyCode": "MYR",
+          "rate": 325.66,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-NOK-1",
+          "countryCode": "NO",
+          "currencyName": "Norwegian Krone",
+          "currencyCode": "NOK",
+          "rate": 142.93,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-NPR-1",
+          "countryCode": "NP",
+          "currencyName": "Nepalese Rupee",
+          "currencyCode": "NPR",
+          "rate": 8.73,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-NZD-1",
+          "countryCode": "NZ",
+          "currencyName": "New Zealand Dollar",
+          "currencyCode": "NZD",
+          "rate": 752.36,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-OMR-1",
+          "countryCode": "OM",
+          "currencyName": "Rial Omani",
+          "currencyCode": "OMR",
+          "rate": 3450.63,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-PHP-1",
+          "countryCode": "PH",
+          "currencyName": "Philippine Peso",
+          "currencyCode": "PHP",
+          "rate": 20.81,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-PKR-1",
+          "countryCode": "PK",
+          "currencyName": "Pakistan Rupee",
+          "currencyCode": "PKR",
+          "rate": 4.8,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-PLN-1",
+          "countryCode": "PL",
+          "currencyName": "Polish Zloty",
+          "currencyCode": "PLN",
+          "rate": 337.33,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-QAR-1",
+          "countryCode": "QA",
+          "currencyName": "Qatari Rial",
+          "currencyCode": "QAR",
+          "rate": 364.51,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-RON-1",
+          "countryCode": "RO",
+          "currencyName": "Romanian Leu",
+          "currencyCode": "RON",
+          "rate": 277.58,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-RUB-1",
+          "countryCode": "RU",
+          "currencyName": "Russian Rouble",
+          "currencyCode": "RUB",
+          "rate": 16.45,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-SAR-1",
+          "countryCode": "SA",
+          "currencyName": "Saudi Riyal",
+          "currencyCode": "SAR",
+          "rate": 354,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-SEK-1",
+          "countryCode": "SE",
+          "currencyName": "Swedish Krona",
+          "currencyCode": "SEK",
+          "rate": 133.97,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-SGD-1",
+          "countryCode": "SG",
+          "currencyName": "Singapore Dollar",
+          "currencyCode": "SGD",
+          "rate": 1037.71,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-THB-1",
+          "countryCode": "TH",
+          "currencyName": "Baht",
+          "currencyCode": "THB",
+          "rate": 39.36,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-TRY-1",
+          "countryCode": "TR",
+          "currencyName": "Turkish Lira",
+          "currencyCode": "TRY",
+          "rate": 26.66,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-TWD-1",
+          "countryCode": "TW",
+          "currencyName": "New Taiwan Dollar",
+          "currencyCode": "TWD",
+          "rate": 40.87,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-USD-1",
+          "countryCode": "US",
+          "currencyName": "US Dollar",
+          "currencyCode": "USD",
+          "rate": 1328.56,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-UZS-1",
+          "countryCode": "UZ",
+          "currencyName": "Uzbekistan Sum",
+          "currencyCode": "UZS",
+          "rate": 0.11,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-VND-1",
+          "countryCode": "VN",
+          "currencyName": "Dong",
+          "currencyCode": "VND",
+          "rate": 0.0514,
+          "date": "2026-11-01",
+          "type": "export"
+        },
+        {
+          "id": "20261101-ZAR-1",
+          "countryCode": "ZA",
+          "currencyName": "Rand",
+          "currencyCode": "ZAR",
+          "rate": 79.92,
+          "date": "2026-11-01",
+          "type": "export"
+        }
+      ],
+      "import": [
+        {
+          "id": "20261101-AED-2",
+          "countryCode": "AE",
+          "currencyName": "UAE Dirham",
+          "currencyCode": "AED",
+          "rate": 361.73,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-ARS-2",
+          "countryCode": "AR",
+          "currencyName": "Argentine Peso",
+          "currencyCode": "ARS",
+          "rate": 0.87,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-AUD-2",
+          "countryCode": "AU",
+          "currencyName": "Australian Dollar",
+          "currencyCode": "AUD",
+          "rate": 933.66,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-BDT-2",
+          "countryCode": "BD",
+          "currencyName": "Taka",
+          "currencyCode": "BDT",
+          "rate": 10.72,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-BHD-2",
+          "countryCode": "BH",
+          "currencyName": "Bahraini Dinar",
+          "currencyCode": "BHD",
+          "rate": 3521.23,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-BND-2",
+          "countryCode": "BN",
+          "currencyName": "Brunei Dollar",
+          "currencyCode": "BND",
+          "rate": 1037.71,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-BRL-2",
+          "countryCode": "BR",
+          "currencyName": "Brazilian Real",
+          "currencyCode": "BRL",
+          "rate": 251.62,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-CAD-2",
+          "countryCode": "CA",
+          "currencyName": "Canadian Dollar",
+          "currencyCode": "CAD",
+          "rate": 948.15,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-CHF-2",
+          "countryCode": "CH",
+          "currencyName": "Swiss Franc",
+          "currencyCode": "CHF",
+          "rate": 1607.31,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-CLP-2",
+          "countryCode": "CL",
+          "currencyName": "Chilean Peso",
+          "currencyCode": "CLP",
+          "rate": 1.34,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-CNY-2",
+          "countryCode": "CN",
+          "currencyName": "Yuan Renminbi",
+          "currencyCode": "CNY",
+          "rate": 199.2,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-COP-2",
+          "countryCode": "CO",
+          "currencyName": "Colombian Peso",
+          "currencyCode": "COP",
+          "rate": 0.42,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-CZK-2",
+          "countryCode": "CZ",
+          "currencyName": "Czech Koruna",
+          "currencyCode": "CZK",
+          "rate": 60.98,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-DKK-2",
+          "countryCode": "DK",
+          "currencyName": "Danish Krone",
+          "currencyCode": "DKK",
+          "rate": 198.55,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-EGP-2",
+          "countryCode": "EG",
+          "currencyName": "Egyptian Pound",
+          "currencyCode": "EGP",
+          "rate": 23.71,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-ETB-2",
+          "countryCode": "ET",
+          "currencyName": "Ethiopian Birr",
+          "currencyCode": "ETB",
+          "rate": 8.22,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-EUR-2",
+          "countryCode": "EU",
+          "currencyName": "Euro",
+          "currencyCode": "EUR",
+          "rate": 1484,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-FJD-2",
+          "countryCode": "FJ",
+          "currencyName": "Fiji Dollar",
+          "currencyCode": "FJD",
+          "rate": 592.49,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-GBP-2",
+          "countryCode": "GB",
+          "currencyName": "Pound Sterling",
+          "currencyCode": "GBP",
+          "rate": 1772.94,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-HKD-2",
+          "countryCode": "HK",
+          "currencyName": "Hong Kong Dollar",
+          "currencyCode": "HKD",
+          "rate": 169.36,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-HUF-2",
+          "countryCode": "HU",
+          "currencyName": "Forint",
+          "currencyCode": "HUF",
+          "rate": 4.05,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-IDR-2",
+          "countryCode": "ID",
+          "currencyName": "Rupiah",
+          "currencyCode": "IDR",
+          "rate": 0.0733,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-ILS-2",
+          "countryCode": "IL",
+          "currencyName": "Shekel",
+          "currencyCode": "ILS",
+          "rate": 429.13,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-INR-2",
+          "countryCode": "IN",
+          "currencyName": "Indian Rupee",
+          "currencyCode": "INR",
+          "rate": 13.96,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-JOD-2",
+          "countryCode": "JO",
+          "currencyName": "Jordanian Dinar",
+          "currencyCode": "JOD",
+          "rate": 1873.85,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-JPY-2",
+          "countryCode": "JP",
+          "currencyName": "Yen",
+          "currencyCode": "JPY",
+          "rate": 8.4305,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-KES-2",
+          "countryCode": "KE",
+          "currencyName": "Kenyan Shilling",
+          "currencyCode": "KES",
+          "rate": 10.22,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-KHR-2",
+          "countryCode": "KH",
+          "currencyName": "Riel",
+          "currencyCode": "KHR",
+          "rate": 0.32,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-KRW-2",
+          "countryCode": "KR",
+          "currencyName": "Won",
+          "currencyCode": "KRW",
+          "rate": 1,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-KWD-2",
+          "countryCode": "KW",
+          "currencyName": "Kuwaiti Dinar",
+          "currencyCode": "KWD",
+          "rate": 4311.4,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-KZT-2",
+          "countryCode": "KZ",
+          "currencyName": "Kazakhstan tenge",
+          "currencyCode": "KZT",
+          "rate": 2.93,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-LKR-2",
+          "countryCode": "LK",
+          "currencyName": "Sri Lanka Rupee",
+          "currencyCode": "LKR",
+          "rate": 4,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-LYD-2",
+          "countryCode": "LY",
+          "currencyName": "Libyan Dinar",
+          "currencyCode": "LYD",
+          "rate": 206.95,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-MMK-2",
+          "countryCode": "MM",
+          "currencyName": "Kyat",
+          "currencyCode": "MMK",
+          "rate": 0.63,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-MNT-2",
+          "countryCode": "MN",
+          "currencyName": "Tugrik",
+          "currencyCode": "MNT",
+          "rate": 0.37,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-MOP-2",
+          "countryCode": "MO",
+          "currencyName": "Pataca",
+          "currencyCode": "MOP",
+          "rate": 164.32,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-MXN-2",
+          "countryCode": "MX",
+          "currencyName": "Mexican Peso",
+          "currencyCode": "MXN",
+          "rate": 71.06,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-MYR-2",
+          "countryCode": "MY",
+          "currencyName": "Malaysian Ringgit",
+          "currencyCode": "MYR",
+          "rate": 325.66,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-NOK-2",
+          "countryCode": "NO",
+          "currencyName": "Norwegian Krone",
+          "currencyCode": "NOK",
+          "rate": 142.93,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-NPR-2",
+          "countryCode": "NP",
+          "currencyName": "Nepalese Rupee",
+          "currencyCode": "NPR",
+          "rate": 8.73,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-NZD-2",
+          "countryCode": "NZ",
+          "currencyName": "New Zealand Dollar",
+          "currencyCode": "NZD",
+          "rate": 752.36,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-OMR-2",
+          "countryCode": "OM",
+          "currencyName": "Rial Omani",
+          "currencyCode": "OMR",
+          "rate": 3450.63,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-PHP-2",
+          "countryCode": "PH",
+          "currencyName": "Philippine Peso",
+          "currencyCode": "PHP",
+          "rate": 20.81,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-PKR-2",
+          "countryCode": "PK",
+          "currencyName": "Pakistan Rupee",
+          "currencyCode": "PKR",
+          "rate": 4.8,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-PLN-2",
+          "countryCode": "PL",
+          "currencyName": "Polish Zloty",
+          "currencyCode": "PLN",
+          "rate": 337.33,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-QAR-2",
+          "countryCode": "QA",
+          "currencyName": "Qatari Rial",
+          "currencyCode": "QAR",
+          "rate": 364.51,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-RON-2",
+          "countryCode": "RO",
+          "currencyName": "Romanian Leu",
+          "currencyCode": "RON",
+          "rate": 277.58,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-RUB-2",
+          "countryCode": "RU",
+          "currencyName": "Russian Rouble",
+          "currencyCode": "RUB",
+          "rate": 16.45,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-SAR-2",
+          "countryCode": "SA",
+          "currencyName": "Saudi Riyal",
+          "currencyCode": "SAR",
+          "rate": 354,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-SEK-2",
+          "countryCode": "SE",
+          "currencyName": "Swedish Krona",
+          "currencyCode": "SEK",
+          "rate": 133.97,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-SGD-2",
+          "countryCode": "SG",
+          "currencyName": "Singapore Dollar",
+          "currencyCode": "SGD",
+          "rate": 1037.71,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-THB-2",
+          "countryCode": "TH",
+          "currencyName": "Baht",
+          "currencyCode": "THB",
+          "rate": 39.36,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-TRY-2",
+          "countryCode": "TR",
+          "currencyName": "Turkish Lira",
+          "currencyCode": "TRY",
+          "rate": 26.66,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-TWD-2",
+          "countryCode": "TW",
+          "currencyName": "New Taiwan Dollar",
+          "currencyCode": "TWD",
+          "rate": 40.87,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-USD-2",
+          "countryCode": "US",
+          "currencyName": "US Dollar",
+          "currencyCode": "USD",
+          "rate": 1328.56,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-UZS-2",
+          "countryCode": "UZ",
+          "currencyName": "Uzbekistan Sum",
+          "currencyCode": "UZS",
+          "rate": 0.11,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-VND-2",
+          "countryCode": "VN",
+          "currencyName": "Dong",
+          "currencyCode": "VND",
+          "rate": 0.0514,
+          "date": "2026-11-01",
+          "type": "import"
+        },
+        {
+          "id": "20261101-ZAR-2",
+          "countryCode": "ZA",
+          "currencyName": "Rand",
+          "currencyCode": "ZAR",
+          "rate": 79.92,
+          "date": "2026-11-01",
+          "type": "import"
+        }
+      ]
+    },
     {
       "startDate": "2026-10-25",
       "export": [
@@ -11559,1057 +12610,6 @@
           "currencyCode": "ZAR",
           "rate": 87.56,
           "date": "2026-08-16",
-          "type": "import"
-        }
-      ]
-    },
-    {
-      "startDate": "2026-08-09",
-      "export": [
-        {
-          "id": "20260809-AED-1",
-          "countryCode": "AE",
-          "currencyName": "UAE Dirham",
-          "currencyCode": "AED",
-          "rate": 388.55,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-ARS-1",
-          "countryCode": "AR",
-          "currencyName": "Argentine Peso",
-          "currencyCode": "ARS",
-          "rate": 0.96,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-AUD-1",
-          "countryCode": "AU",
-          "currencyName": "Australian Dollar",
-          "currencyCode": "AUD",
-          "rate": 1003.98,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-BDT-1",
-          "countryCode": "BD",
-          "currencyName": "Taka",
-          "currencyCode": "BDT",
-          "rate": 11.54,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-BHD-1",
-          "countryCode": "BH",
-          "currencyName": "Bahraini Dinar",
-          "currencyCode": "BHD",
-          "rate": 3784.81,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-BND-1",
-          "countryCode": "BN",
-          "currencyName": "Brunei Dollar",
-          "currencyCode": "BND",
-          "rate": 1113,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-BRL-1",
-          "countryCode": "BR",
-          "currencyName": "Brazilian Real",
-          "currencyCode": "BRL",
-          "rate": 279.54,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-CAD-1",
-          "countryCode": "CA",
-          "currencyName": "Canadian Dollar",
-          "currencyCode": "CAD",
-          "rate": 1017.19,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-CHF-1",
-          "countryCode": "CH",
-          "currencyName": "Swiss Franc",
-          "currencyCode": "CHF",
-          "rate": 1763.55,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-CLP-1",
-          "countryCode": "CL",
-          "currencyName": "Chilean Peso",
-          "currencyCode": "CLP",
-          "rate": 1.55,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-CNY-1",
-          "countryCode": "CN",
-          "currencyName": "Yuan Renminbi",
-          "currencyCode": "CNY",
-          "rate": 211.49,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-COP-1",
-          "countryCode": "CO",
-          "currencyName": "Colombian Peso",
-          "currencyCode": "COP",
-          "rate": 0.45,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-CZK-1",
-          "countryCode": "CZ",
-          "currencyName": "Czech Koruna",
-          "currencyCode": "CZK",
-          "rate": 67.98,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-DKK-1",
-          "countryCode": "DK",
-          "currencyName": "Danish Krone",
-          "currencyCode": "DKK",
-          "rate": 220.16,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-EGP-1",
-          "countryCode": "EG",
-          "currencyName": "Egyptian Pound",
-          "currencyCode": "EGP",
-          "rate": 28.52,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-ETB-1",
-          "countryCode": "ET",
-          "currencyName": "Ethiopian Birr",
-          "currencyCode": "ETB",
-          "rate": 8.89,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-EUR-1",
-          "countryCode": "EU",
-          "currencyName": "Euro",
-          "currencyCode": "EUR",
-          "rate": 1645.8,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-FJD-1",
-          "countryCode": "FJ",
-          "currencyName": "Fiji Dollar",
-          "currencyCode": "FJD",
-          "rate": 644.73,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-GBP-1",
-          "countryCode": "GB",
-          "currencyName": "Pound Sterling",
-          "currencyCode": "GBP",
-          "rate": 1920.63,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-HKD-1",
-          "countryCode": "HK",
-          "currencyName": "Hong Kong Dollar",
-          "currencyCode": "HKD",
-          "rate": 181.95,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-HUF-1",
-          "countryCode": "HU",
-          "currencyName": "Forint",
-          "currencyCode": "HUF",
-          "rate": 4.53,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-IDR-1",
-          "countryCode": "ID",
-          "currencyName": "Rupiah",
-          "currencyCode": "IDR",
-          "rate": 0.0794,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-ILS-1",
-          "countryCode": "IL",
-          "currencyName": "Shekel",
-          "currencyCode": "ILS",
-          "rate": 471.54,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-INR-1",
-          "countryCode": "IN",
-          "currencyName": "Indian Rupee",
-          "currencyCode": "INR",
-          "rate": 14.98,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-JOD-1",
-          "countryCode": "JO",
-          "currencyName": "Jordanian Dinar",
-          "currencyCode": "JOD",
-          "rate": 2012.78,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-JPY-1",
-          "countryCode": "JP",
-          "currencyName": "Yen",
-          "currencyCode": "JPY",
-          "rate": 9.0479,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-KES-1",
-          "countryCode": "KE",
-          "currencyName": "Kenyan Shilling",
-          "currencyCode": "KES",
-          "rate": 11.04,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-KHR-1",
-          "countryCode": "KH",
-          "currencyName": "Riel",
-          "currencyCode": "KHR",
-          "rate": 0.35,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-KRW-1",
-          "countryCode": "KR",
-          "currencyName": "Won",
-          "currencyCode": "KRW",
-          "rate": 1,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-KWD-1",
-          "countryCode": "KW",
-          "currencyName": "Kuwaiti Dinar",
-          "currencyCode": "KWD",
-          "rate": 4642.95,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-KZT-1",
-          "countryCode": "KZ",
-          "currencyName": "Kazakhstan tenge",
-          "currencyCode": "KZT",
-          "rate": 3.02,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-LKR-1",
-          "countryCode": "LK",
-          "currencyName": "Sri Lanka Rupee",
-          "currencyCode": "LKR",
-          "rate": 4.25,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-LYD-1",
-          "countryCode": "LY",
-          "currencyName": "Libyan Dinar",
-          "currencyCode": "LYD",
-          "rate": 223.99,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-MMK-1",
-          "countryCode": "MM",
-          "currencyName": "Kyat",
-          "currencyCode": "MMK",
-          "rate": 0.68,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-MNT-1",
-          "countryCode": "MN",
-          "currencyName": "Tugrik",
-          "currencyCode": "MNT",
-          "rate": 0.4,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-MOP-1",
-          "countryCode": "MO",
-          "currencyName": "Pataca",
-          "currencyCode": "MOP",
-          "rate": 176.55,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-MXN-1",
-          "countryCode": "MX",
-          "currencyName": "Mexican Peso",
-          "currencyCode": "MXN",
-          "rate": 82.63,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-MYR-1",
-          "countryCode": "MY",
-          "currencyName": "Malaysian Ringgit",
-          "currencyCode": "MYR",
-          "rate": 348.8,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-NOK-1",
-          "countryCode": "NO",
-          "currencyName": "Norwegian Krone",
-          "currencyCode": "NOK",
-          "rate": 149.82,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-NPR-1",
-          "countryCode": "NP",
-          "currencyName": "Nepalese Rupee",
-          "currencyCode": "NPR",
-          "rate": 9.36,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-NZD-1",
-          "countryCode": "NZ",
-          "currencyName": "New Zealand Dollar",
-          "currencyCode": "NZD",
-          "rate": 839.06,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-OMR-1",
-          "countryCode": "OM",
-          "currencyName": "Rial Omani",
-          "currencyCode": "OMR",
-          "rate": 3706.46,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-PHP-1",
-          "countryCode": "PH",
-          "currencyName": "Philippine Peso",
-          "currencyCode": "PHP",
-          "rate": 23.42,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-PKR-1",
-          "countryCode": "PK",
-          "currencyName": "Pakistan Rupee",
-          "currencyCode": "PKR",
-          "rate": 5.14,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-PLN-1",
-          "countryCode": "PL",
-          "currencyName": "Polish Zloty",
-          "currencyCode": "PLN",
-          "rate": 382.44,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-QAR-1",
-          "countryCode": "QA",
-          "currencyName": "Qatari Rial",
-          "currencyCode": "QAR",
-          "rate": 391.6,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-RON-1",
-          "countryCode": "RO",
-          "currencyName": "Romanian Leu",
-          "currencyCode": "RON",
-          "rate": 313.48,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-RUB-1",
-          "countryCode": "RU",
-          "currencyName": "Russian Rouble",
-          "currencyCode": "RUB",
-          "rate": 17.61,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-SAR-1",
-          "countryCode": "SA",
-          "currencyName": "Saudi Riyal",
-          "currencyCode": "SAR",
-          "rate": 380,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-SEK-1",
-          "countryCode": "SE",
-          "currencyName": "Swedish Krona",
-          "currencyCode": "SEK",
-          "rate": 149.93,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-SGD-1",
-          "countryCode": "SG",
-          "currencyName": "Singapore Dollar",
-          "currencyCode": "SGD",
-          "rate": 1113,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-THB-1",
-          "countryCode": "TH",
-          "currencyName": "Baht",
-          "currencyCode": "THB",
-          "rate": 42.91,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-TRY-1",
-          "countryCode": "TR",
-          "currencyName": "Turkish Lira",
-          "currencyCode": "TRY",
-          "rate": 30,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-TWD-1",
-          "countryCode": "TW",
-          "currencyName": "New Taiwan Dollar",
-          "currencyCode": "TWD",
-          "rate": 44.15,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-USD-1",
-          "countryCode": "US",
-          "currencyName": "US Dollar",
-          "currencyCode": "USD",
-          "rate": 1427.06,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-UZS-1",
-          "countryCode": "UZ",
-          "currencyName": "Uzbekistan Sum",
-          "currencyCode": "UZS",
-          "rate": 0.12,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-VND-1",
-          "countryCode": "VN",
-          "currencyName": "Dong",
-          "currencyCode": "VND",
-          "rate": 0.0543,
-          "date": "2026-08-09",
-          "type": "export"
-        },
-        {
-          "id": "20260809-ZAR-1",
-          "countryCode": "ZA",
-          "currencyName": "Rand",
-          "currencyCode": "ZAR",
-          "rate": 86.94,
-          "date": "2026-08-09",
-          "type": "export"
-        }
-      ],
-      "import": [
-        {
-          "id": "20260809-AED-2",
-          "countryCode": "AE",
-          "currencyName": "UAE Dirham",
-          "currencyCode": "AED",
-          "rate": 388.55,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-ARS-2",
-          "countryCode": "AR",
-          "currencyName": "Argentine Peso",
-          "currencyCode": "ARS",
-          "rate": 0.96,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-AUD-2",
-          "countryCode": "AU",
-          "currencyName": "Australian Dollar",
-          "currencyCode": "AUD",
-          "rate": 1003.98,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-BDT-2",
-          "countryCode": "BD",
-          "currencyName": "Taka",
-          "currencyCode": "BDT",
-          "rate": 11.54,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-BHD-2",
-          "countryCode": "BH",
-          "currencyName": "Bahraini Dinar",
-          "currencyCode": "BHD",
-          "rate": 3784.81,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-BND-2",
-          "countryCode": "BN",
-          "currencyName": "Brunei Dollar",
-          "currencyCode": "BND",
-          "rate": 1113,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-BRL-2",
-          "countryCode": "BR",
-          "currencyName": "Brazilian Real",
-          "currencyCode": "BRL",
-          "rate": 279.54,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-CAD-2",
-          "countryCode": "CA",
-          "currencyName": "Canadian Dollar",
-          "currencyCode": "CAD",
-          "rate": 1017.19,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-CHF-2",
-          "countryCode": "CH",
-          "currencyName": "Swiss Franc",
-          "currencyCode": "CHF",
-          "rate": 1763.55,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-CLP-2",
-          "countryCode": "CL",
-          "currencyName": "Chilean Peso",
-          "currencyCode": "CLP",
-          "rate": 1.55,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-CNY-2",
-          "countryCode": "CN",
-          "currencyName": "Yuan Renminbi",
-          "currencyCode": "CNY",
-          "rate": 211.49,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-COP-2",
-          "countryCode": "CO",
-          "currencyName": "Colombian Peso",
-          "currencyCode": "COP",
-          "rate": 0.45,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-CZK-2",
-          "countryCode": "CZ",
-          "currencyName": "Czech Koruna",
-          "currencyCode": "CZK",
-          "rate": 67.98,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-DKK-2",
-          "countryCode": "DK",
-          "currencyName": "Danish Krone",
-          "currencyCode": "DKK",
-          "rate": 220.16,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-EGP-2",
-          "countryCode": "EG",
-          "currencyName": "Egyptian Pound",
-          "currencyCode": "EGP",
-          "rate": 28.52,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-ETB-2",
-          "countryCode": "ET",
-          "currencyName": "Ethiopian Birr",
-          "currencyCode": "ETB",
-          "rate": 8.89,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-EUR-2",
-          "countryCode": "EU",
-          "currencyName": "Euro",
-          "currencyCode": "EUR",
-          "rate": 1645.8,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-FJD-2",
-          "countryCode": "FJ",
-          "currencyName": "Fiji Dollar",
-          "currencyCode": "FJD",
-          "rate": 644.73,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-GBP-2",
-          "countryCode": "GB",
-          "currencyName": "Pound Sterling",
-          "currencyCode": "GBP",
-          "rate": 1920.63,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-HKD-2",
-          "countryCode": "HK",
-          "currencyName": "Hong Kong Dollar",
-          "currencyCode": "HKD",
-          "rate": 181.95,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-HUF-2",
-          "countryCode": "HU",
-          "currencyName": "Forint",
-          "currencyCode": "HUF",
-          "rate": 4.53,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-IDR-2",
-          "countryCode": "ID",
-          "currencyName": "Rupiah",
-          "currencyCode": "IDR",
-          "rate": 0.0794,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-ILS-2",
-          "countryCode": "IL",
-          "currencyName": "Shekel",
-          "currencyCode": "ILS",
-          "rate": 471.54,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-INR-2",
-          "countryCode": "IN",
-          "currencyName": "Indian Rupee",
-          "currencyCode": "INR",
-          "rate": 14.98,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-JOD-2",
-          "countryCode": "JO",
-          "currencyName": "Jordanian Dinar",
-          "currencyCode": "JOD",
-          "rate": 2012.78,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-JPY-2",
-          "countryCode": "JP",
-          "currencyName": "Yen",
-          "currencyCode": "JPY",
-          "rate": 9.0479,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-KES-2",
-          "countryCode": "KE",
-          "currencyName": "Kenyan Shilling",
-          "currencyCode": "KES",
-          "rate": 11.04,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-KHR-2",
-          "countryCode": "KH",
-          "currencyName": "Riel",
-          "currencyCode": "KHR",
-          "rate": 0.35,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-KRW-2",
-          "countryCode": "KR",
-          "currencyName": "Won",
-          "currencyCode": "KRW",
-          "rate": 1,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-KWD-2",
-          "countryCode": "KW",
-          "currencyName": "Kuwaiti Dinar",
-          "currencyCode": "KWD",
-          "rate": 4642.95,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-KZT-2",
-          "countryCode": "KZ",
-          "currencyName": "Kazakhstan tenge",
-          "currencyCode": "KZT",
-          "rate": 3.02,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-LKR-2",
-          "countryCode": "LK",
-          "currencyName": "Sri Lanka Rupee",
-          "currencyCode": "LKR",
-          "rate": 4.25,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-LYD-2",
-          "countryCode": "LY",
-          "currencyName": "Libyan Dinar",
-          "currencyCode": "LYD",
-          "rate": 223.99,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-MMK-2",
-          "countryCode": "MM",
-          "currencyName": "Kyat",
-          "currencyCode": "MMK",
-          "rate": 0.68,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-MNT-2",
-          "countryCode": "MN",
-          "currencyName": "Tugrik",
-          "currencyCode": "MNT",
-          "rate": 0.4,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-MOP-2",
-          "countryCode": "MO",
-          "currencyName": "Pataca",
-          "currencyCode": "MOP",
-          "rate": 176.55,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-MXN-2",
-          "countryCode": "MX",
-          "currencyName": "Mexican Peso",
-          "currencyCode": "MXN",
-          "rate": 82.63,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-MYR-2",
-          "countryCode": "MY",
-          "currencyName": "Malaysian Ringgit",
-          "currencyCode": "MYR",
-          "rate": 348.8,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-NOK-2",
-          "countryCode": "NO",
-          "currencyName": "Norwegian Krone",
-          "currencyCode": "NOK",
-          "rate": 149.82,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-NPR-2",
-          "countryCode": "NP",
-          "currencyName": "Nepalese Rupee",
-          "currencyCode": "NPR",
-          "rate": 9.36,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-NZD-2",
-          "countryCode": "NZ",
-          "currencyName": "New Zealand Dollar",
-          "currencyCode": "NZD",
-          "rate": 839.06,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-OMR-2",
-          "countryCode": "OM",
-          "currencyName": "Rial Omani",
-          "currencyCode": "OMR",
-          "rate": 3706.46,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-PHP-2",
-          "countryCode": "PH",
-          "currencyName": "Philippine Peso",
-          "currencyCode": "PHP",
-          "rate": 23.42,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-PKR-2",
-          "countryCode": "PK",
-          "currencyName": "Pakistan Rupee",
-          "currencyCode": "PKR",
-          "rate": 5.14,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-PLN-2",
-          "countryCode": "PL",
-          "currencyName": "Polish Zloty",
-          "currencyCode": "PLN",
-          "rate": 382.44,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-QAR-2",
-          "countryCode": "QA",
-          "currencyName": "Qatari Rial",
-          "currencyCode": "QAR",
-          "rate": 391.6,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-RON-2",
-          "countryCode": "RO",
-          "currencyName": "Romanian Leu",
-          "currencyCode": "RON",
-          "rate": 313.48,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-RUB-2",
-          "countryCode": "RU",
-          "currencyName": "Russian Rouble",
-          "currencyCode": "RUB",
-          "rate": 17.61,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-SAR-2",
-          "countryCode": "SA",
-          "currencyName": "Saudi Riyal",
-          "currencyCode": "SAR",
-          "rate": 380,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-SEK-2",
-          "countryCode": "SE",
-          "currencyName": "Swedish Krona",
-          "currencyCode": "SEK",
-          "rate": 149.93,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-SGD-2",
-          "countryCode": "SG",
-          "currencyName": "Singapore Dollar",
-          "currencyCode": "SGD",
-          "rate": 1113,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-THB-2",
-          "countryCode": "TH",
-          "currencyName": "Baht",
-          "currencyCode": "THB",
-          "rate": 42.91,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-TRY-2",
-          "countryCode": "TR",
-          "currencyName": "Turkish Lira",
-          "currencyCode": "TRY",
-          "rate": 30,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-TWD-2",
-          "countryCode": "TW",
-          "currencyName": "New Taiwan Dollar",
-          "currencyCode": "TWD",
-          "rate": 44.15,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-USD-2",
-          "countryCode": "US",
-          "currencyName": "US Dollar",
-          "currencyCode": "USD",
-          "rate": 1427.06,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-UZS-2",
-          "countryCode": "UZ",
-          "currencyName": "Uzbekistan Sum",
-          "currencyCode": "UZS",
-          "rate": 0.12,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-VND-2",
-          "countryCode": "VN",
-          "currencyName": "Dong",
-          "currencyCode": "VND",
-          "rate": 0.0543,
-          "date": "2026-08-09",
-          "type": "import"
-        },
-        {
-          "id": "20260809-ZAR-2",
-          "countryCode": "ZA",
-          "currencyName": "Rand",
-          "currencyCode": "ZAR",
-          "rate": 86.94,
-          "date": "2026-08-09",
           "type": "import"
         }
       ]
